@@ -12,7 +12,7 @@ Details on the app features.
 ## [Redux Store Shape](https://github.com/nachen98/Discord-Clone/wiki/Redux-Store-Shape)
 Pseudo code for the Redux store state.
 
-## [User Story]
+## [User Story](https://github.com/nachen98/Discord-Clone/wiki/User-Stories)
 Description of what's being built.
 
 
