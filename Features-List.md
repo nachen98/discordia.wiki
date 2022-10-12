@@ -4,11 +4,22 @@
 * Existing users are able to log in upon validation.
 * Users are able to log out of their account.
 
-## Spots
-* All spots information can be read by logged in users.
-* Owners of the spots are able to update the spot's information.
-* Users can create their own spots once becoming an owner.
-* Owners can delete their spots.
+## Server
+* Servers are loaded upon user login.
+* Users can create their own server.
+* Owner of the server is able to update the server's information.
+* Owners can delete their server.
 
-## Reviews
-* Users are able to write, read and delete reviews for spots.
+## Channel
+* Servers are loaded upon user login.
+* Users can create their own server.
+* Owner of the server is able to update the server's information.
+* Owners can delete their server.
+
+## Live Chat
+* Users are able to post messages onto their channels.
+* Users can view all the posts on this channel.
+
+## Direct Messaging via private users
+* Users can send direct message to other users.
+* Users are able to read all the direct messages.
