@@ -1,6 +1,6 @@
 Welcome to the Discord-Clone wiki! This is a group project accomplished by Yibo Guo, Justin Hang and Na Chen.
 
-## [API Documentation]
+## [API Documentation](https://github.com/nachen98/Discord-Clone/wiki/API-Documentation)
 API routes used to interact with the database.
 
 ## [Database Schema]
