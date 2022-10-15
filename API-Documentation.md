@@ -254,6 +254,18 @@ Returns all the regular servers associated with the current user.
       ]
     }
     ```
+* Error response: Couldn't find a Server with the specified id
+  * Status Code: 404
+  * Headers:
+    * Content-Type: application/json
+  * Body:
+
+    ```json
+    {
+      "message": "Server couldn't be found",
+      "statusCode": 404
+    }
+    ```
 
 ### Get all DM Servers owned by the Current User
 Returns all the DM servers associated with the current user.
@@ -347,6 +359,8 @@ Return the details of a regular server specified by its id.
         }
       }
     ```
+
+
 
 ## Create a Regular Server
 Creates and returns a new regular server.
