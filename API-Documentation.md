@@ -224,7 +224,7 @@ user's information.
     ```
 
 ## SERVERS
-### Get all Regular Servers owned by the Current User
+### Get all Regular Servers associated by the Current User
 Returns all the regular servers associated with the current user.
 
 * Require Authentication: true
