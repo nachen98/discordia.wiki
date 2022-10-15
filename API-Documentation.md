@@ -396,7 +396,7 @@ Edits and returns an updated regular server.
 
 * Require Authentication: true
 * Request
-  * Method: POST
+  * Method: PUT
   * URL: /api/servers/regular/<int:serverId>
   * Headers:
     * Content-Type: application/json
@@ -527,7 +527,6 @@ Creates and returns a new channel.
 
     ```json
             {
-            "id": 1
             "name": "welcome",
             "topic": "welcome message",
             "isVoice": False,
@@ -557,7 +556,7 @@ Edits and returns an updated channel.
 
 * Require Authentication: true
 * Request
-  * Method: POST
+  * Method: PUT
   * URL: /api/channels/<int:channelId>
   * Headers:
     * Content-Type: application/json
