@@ -486,7 +486,7 @@ Deletes an existing regular server.
 
 ## CHANNELS
 
-## Get details of a single channel from an id
+### Get details of a single channel from an id
 Return the details of a channel specified by its id.
 
 * Require Authentication: false
@@ -528,7 +528,7 @@ Return the details of a channel specified by its id.
         }
       }
     ```
-## Creates a Channel
+### Creates a Channel
 Creates and returns a new channel.
 
 * Require Authentication: true
@@ -565,7 +565,7 @@ Creates and returns a new channel.
             }
     ```
 
-## Edits a Channel
+### Edits a Channel
 Edits and returns an updated channel.
 
 * Require Authentication: true
