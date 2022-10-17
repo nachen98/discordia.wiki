@@ -309,7 +309,7 @@ Returns all the DM servers associated with the current user.
     }
     ```
 
-## Get details of a single Regular Server from an id
+### Get details of a single Regular Server from an id
 Return the details of a regular server specified by its id.
 
 * Require Authentication: false
@@ -362,7 +362,7 @@ Return the details of a regular server specified by its id.
 
 
 
-## Create a Regular Server
+### Create a Regular Server
 Creates and returns a new regular server.
 
 * Require Authentication: true
@@ -405,7 +405,7 @@ Creates and returns a new regular server.
     ```
 
 
-## Edits a Regular Server
+### Edits a Regular Server
 Edits and returns an updated regular server.
 
 * Require Authentication: true
